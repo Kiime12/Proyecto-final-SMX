@@ -105,6 +105,8 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 <details>
   <summary><h2 styles="display: inline-block;">Mapa de navegabilidad</h2></summary>
 
+![Diagrama Entidad-Relación de SparenSupers](sparensupers.png)
+
 </details>
 
 
