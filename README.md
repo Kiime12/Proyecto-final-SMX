@@ -123,6 +123,8 @@ Todo el proyecto se intentará adaptar a dispositivos móviles y de escritorio b
 de accesibilidad, siguiendo un proceso de planificación, diseño con wireframes propios 
 y testeos.
 
+![Colores de la web](AdobeColor-Mi_tema_de_color.jpeg)
+
 </details>
 
 
