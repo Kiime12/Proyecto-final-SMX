@@ -94,6 +94,13 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
   <summary><h2 styles="display: inline-block;">Diseño</h2></summary>
 
   ![Diseño de la web](1.png)
+   ![Diseño de la web](2.png)
+    ![Diseño de la web](3.png)
+     ![Diseño de la web](4.png)
+      ![Diseño de la web](5.png)
+       ![Diseño de la web](6.png)
+        ![Diseño de la web](7.png)
+         ![Diseño de la web](8.png)
   
 </details>
 
