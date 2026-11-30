@@ -110,6 +110,61 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 
 <details>
   <summary><h2 styles="display: inline-block;">Base de datos</h2></summary>
+La base de datos de **SparenSupers** está diseñada bajo un modelo relacional y normalizado para centralizar el catálogo, los precios por supermercado y las listas de compra de forma ordenada, evitando duplicidades y facilitando futuras ampliaciones.
+
+  ### Funciones que apoya la base de datos
+
+  * **Comparación y ordenación de precios:** permite consultar artículos disponibles en distintos supermercados, ordenar resultados de menor a mayor precio y evaluar el coste real según formato o peso.
+  * **Búsqueda y filtrado por categorías:** organiza el catálogo por secciones específicas (lácteos, verduras, congelados, etc.) o permite filtrar directamente por cadena de supermercado.
+  * **Gestión de usuarios y listas personalizadas:** facilita el registro e inicio de sesión para crear, guardar y administrar múltiples listas de la compra, añadiendo o eliminando artículos.
+  * **Exportación y envío de listas:** permite descargar la lista generada en PDF o enviarla al correo electrónico asociado a la cuenta.
+  * **Localización de establecimientos:** registra la ubicación física de cada supermercado para facilitar la planificación de la compra.
+
+  ### Entidades principales y estructura de datos
+
+  * **Cliente:** almacena los datos personales y de acceso del usuario registrado (`IdCliente` PK INT, `Nombre` VARCHAR, `Apellidos` VARCHAR, `Correo electrónico` VARCHAR).
+  * **Supermercados:** registra las cadenas comerciales y su dirección física (`IdSupermercado` PK INT, `Nombre` VARCHAR, `Dirección` VARCHAR).
+  * **Productos:** contiene el catálogo con peso y precio por kilogramo o unidad (`IdProducto` PK INT, `IdCategoría` FK INT, `Peso producto` DECIMAL, `Precio/KG` DECIMAL).
+  * **Lista Compra:** gestiona las listas creadas por el usuario (`IdLista` PK INT, `NombreLista` VARCHAR).
+  * **Categorías / Categoría:** agrupa los productos en secciones para agilizar búsquedas y filtros (`IdCategoría` PK INT, `Nombre` VARCHAR).
+
+  **Tablas intermedias (relaciones N:M):**
+
+  * `Cliente_Lista`: `IdClienteLista` (PK, INT), `IdCliente` (FK, INT), `IdLista` (FK, INT).
+  * `Lista_Producto`: `IdLista_Producto` (PK, INT), `IdProducto` (FK, INT), `IdLista` (FK, INT).
+  * `Super_Productos`: `IdSuperProductos` (PK, INT), `IdSupermercado` (FK, INT), `IdProducto` (FK, INT).
+
+  ### Diagrama entidad-relación
+
+  Si subes la imagen del diagrama a tu repositorio (por ejemplo en una carpeta `img/` o `docs/`), puedes enlazarla así:
+
+  ![Diagrama Entidad-Relación de SparenSupers](img/diagrama-bd.png)
+
+  ### Relaciones
+
+  * **Cliente y Lista de la compra (N:M) mediante `Cliente_Lista`:** un cliente puede crear y gestionar varias listas (semanales, mensuales, etc.) y una lista puede asociarse o consultarse por varios usuarios sin duplicar información.
+  * **Lista de la compra y Productos (N:M) mediante `Lista_Producto`:** una lista reúne distintos productos y un mismo producto puede aparecer en las listas de muchos usuarios, permitiendo añadir, quitar o repetir artículos.
+  * **Supermercados y Productos (N:M) mediante `Super_Productos`:** cada supermercado ofrece múltiples artículos y un mismo producto puede venderse en distintas cadenas, permitiendo guardar y comparar precios según el establecimiento.
+  * **Categorías y Productos (1:N):** una categoría agrupa varios productos, mientras que cada producto pertenece a una única categoría para mantener la navegación limpia.
+
+  ### Simulación de datos
+
+  Ejemplo de registros para validar claves y relaciones:
+
+  * **Cliente:** `IdCliente: 1` | `Nombre: Laia` | `Apellidos: Navarro Godoy` | `Correo electrónico: laianago@gmail.com`
+  * **Supermercados:** `IdSupermercado: 1` | `Nombre: Mercadona` | `Dirección: Carrer Barcelona, 1, 00000 Barcelona`
+  * **Categorías:** `IdCategoría: 1` | `Nombre: Lácteos y bebidas vegetales`
+  * **Productos:** `IdProducto: 1` | `IdCategoria: 1` (Lácteos y bebidas vegetales) | `Peso producto: 1,00 (Kg/L)` | `Precio/KG: 1,10€`
+  * **Super-Productos:** `IdSuper_Productos: 1` | `IdSupermercado: 1` (Mercadona) | `IdProducto: 1`
+  * **Lista de la Compra:** `IdLista: 1` | `Nombre: Compra semanal`
+  * **Cliente_Lista:** `IdCliente Lista: 1` | `IdCliente: 1` (Laia Navarro Godoy) | `IdLista: 1` (Compra semanal)
+  * **Lista_Producto:** `IdLista Producto: 1` | `IdLista: 1` (Compra semanal) | `IdProducto: 1`
+
+  ### Reflexiones y dificultades
+
+  Trabajar en el diseño de la base de datos de **SparenSupers** me ha enseñado lo importante que es tener una buena estructura antes de comenzar con el diseño visual de la web. Organizar bien las tablas evita que los datos se repitan sin necesidad, algo bastante importante cuando un mismo producto tiene precios distintos según el supermercado. Además, definir correctamente las claves primarias y foráneas permite que la aplicación cruce la información de las listas y los precios de forma rápida, segura y sin errores.
+
+  Durante el proceso, me ha costado entender la gestión de las relaciones, ya que he tenido que analizar con detalle cómo estructurar las tablas intermedias y configurar sus claves foráneas para evitar duplicidades y asegurar la integridad de los datos.
   
 </details>
 
