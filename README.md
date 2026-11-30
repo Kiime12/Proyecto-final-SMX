@@ -28,7 +28,7 @@ Proyecto-final-SMX
 
 <details>
  <summary><h2 style="display: inline-block;">Introducción</h2></summary>
- 
+SparenSupers es una aplicación web diseñada bajo una arquitectura cliente-servidor y dirigida a un público que busca ahorrar al hacer la compra, optimizando tanto su presupuesto como el tiempo invertido en comparar precios. A través de una interfaz intuitiva con una identidad visual cuidada en tonos granate, crema y gris oscuro, la plataforma centraliza el catálogo de distintos supermercados —con un prototipo inicial centrado en cuatro cadenas de Barcelona y una selección de unos veinte productos básicos—, permitiendo a los usuarios identificar de forma rápida dónde adquirir cada artículo al mejor coste y gestionar sus listas de compra sin desplazamientos ni gastos innecesarios. Además de ofrecer una experiencia ágil para el usuario final, este proyecto integra los conocimientos técnicos de administración de sistemas, redes, seguridad y desarrollo web, apoyándose en una base de datos relacional normalizada y en una infraestructura de red segmentada para garantizar el buen funcionamiento, la coherencia y la seguridad de todo el sistema.
 </details>
 
 <details>
