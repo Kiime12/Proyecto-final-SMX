@@ -33,17 +33,16 @@ SparenSupers es una aplicación web diseñada bajo una arquitectura cliente-serv
 
 <details>
  <summary><h2 style="display: inline-block;">Briefing</h2></summary>
- La selección de mi idea se basa en la optimización de recursos a la hora de hacer la compra, ayudándonos a ahorrar dinero, energía, y si se puede conseguir, gasolina.
- <br>
- <br>
- La idea del proyecto es crear una web donde podamos obtener los precios de los supermercados más famosos (Mercadona, Dia, Lidl, Carrefour), ofreciéndonos los mejores precios de cada producto en orden ascendente, esta web también contará con una lista de la compra para poder guardar los productos deseados de cada supermercado para no olvidarnos de nada. Un extra que me gustaría poder hacer si me da tiempo es que esta web pueda hacer rutas óptimas para evitar hacer rutas más largas entre supermercados. 
- <br>
- <br>
- Este proyecto va dirigido a todas las personas que no quieren perder tiempo buscando los mejores precios entre supermercados  consiguiendo así, ahorrar tiempo y dinero a la hora de hacer la compra. 
-<br>
- <br>
- Las asignaturas que considero que predominaran en este proyecto serán <b>servicios red</b>, <b>seguridad informática</b> y <b>aplicaciones web</b> ya que por una parte servicios red me enseñará ya que por una parte, servicios red me enseñará a administrar el hosting, los puertos y la conectividad necesaria para mantener la web activa; seguridad informática garantizará la protección del sistema, la privacidad de los usuarios y el tráfico cifrado; mientras que aplicaciones web me dará las herramientas para diseñar una interfaz intuitiva y gestionar la base de datos de los productos.
-<br>
+La selección de mi idea nace de la necesidad de optimizar los recursos a la hora de hacer la compra, ayudando al usuario a ahorrar dinero, tiempo y, en la medida de lo posible, combustible en los desplazamientos.
+
+  El objetivo principal de **SparenSupers** es crear una plataforma web que reúna los precios de las principales cadenas de supermercados (**Mercadona, Dia, Lidl y Carrefour**), mostrando los artículos ordenados de menor a mayor coste para facilitar la comparación. Además, la aplicación incorporará una **lista de la compra interactiva** para guardar los productos deseados de cada tienda y no olvidar nada[cite: 6]. Como mejora adicional (si el tiempo de desarrollo lo permite), me gustaría integrar un sistema de **rutas óptimas** que calcule el recorrido más corto entre los supermercados seleccionados[cite: 6].
+
+  Este proyecto va dirigido a cualquier persona que quiera evitar perder tiempo revisando catálogos por separado, logrando agilizar su planificación y reducir el gasto de su cesta básica[cite: 6].
+
+  A nivel académico, los módulos del ciclo que más peso tendrán en el desarrollo son:
+  * **Servicios en red:** para administrar el alojamiento, la configuración de puertos y la conectividad necesaria para mantener la web operativa[cite: 6].
+  * **Seguridad informática:** para garantizar la protección del servidor, el cifrado del tráfico (HTTPS) y la privacidad de los datos de los usuarios[cite: 6].
+  * **Aplicaciones web:** para diseñar una interfaz intuitiva y gestionar correctamente la base de datos de productos y precios[cite: 6].
  
 </details>
 
