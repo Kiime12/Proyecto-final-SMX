@@ -138,7 +138,7 @@ La base de datos de **SparenSupers** está diseñada bajo un modelo relacional y
 
   Si subes la imagen del diagrama a tu repositorio (por ejemplo en una carpeta `img/` o `docs/`), puedes enlazarla así:
 
-  ![Diagrama Entidad-Relación de SparenSupers](img/diagrama-bd.png)
+  ![Diagrama Entidad-Relación de SparenSupers](proyecto.png)
 
   ### Relaciones
 
