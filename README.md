@@ -35,14 +35,15 @@ SparenSupers es una aplicación web diseñada bajo una arquitectura cliente-serv
  <summary><h2 style="display: inline-block;">Briefing</h2></summary>
 La selección de mi idea nace de la necesidad de optimizar los recursos a la hora de hacer la compra, ayudando al usuario a ahorrar dinero, tiempo y, en la medida de lo posible, combustible en los desplazamientos.
 
-  El objetivo principal de **SparenSupers** es crear una plataforma web que reúna los precios de las principales cadenas de supermercados (Mercadona, Dia, Lidl y Carrefour), mostrando los artículos ordenados de menor a mayor coste para facilitar la comparación. Además, la aplicación incorporará una lista de la compra interactiva para guardar los productos deseados de cada tienda y no olvidar nada[cite: 6]. Como mejora adicional (si el tiempo de desarrollo lo permite), me gustaría integrar un sistema de rutas óptimas que calcule el recorrido más corto entre los supermercados seleccionados[cite: 6].
+  El objetivo principal de SparenSupers es crear una plataforma web que reúna los precios de las principales cadenas de supermercados (Mercadona, Dia, Lidl y Carrefour), mostrando los artículos ordenados de menor a mayor coste para facilitar la comparación. Además, la aplicación incorporará una lista de la compra interactiva para guardar los productos deseados de cada tienda y no olvidar nada. Como mejora adicional (si el tiempo de desarrollo lo permite), me gustaría integrar un sistema de rutas óptimas que calcule el recorrido más corto entre los supermercados seleccionados.
 
-  Este proyecto va dirigido a cualquier persona que quiera evitar perder tiempo revisando catálogos por separado, logrando agilizar su planificación y reducir el gasto de su cesta básica[cite: 6].
+  Este proyecto va dirigido a cualquier persona que quiera evitar perder tiempo revisando catálogos por separado, logrando agilizar su planificación y reducir el gasto de su cesta básica.
 
   A nivel académico, los módulos del ciclo que más peso tendrán en el desarrollo son:
-  * **Servicios en red:** para administrar el alojamiento, la configuración de puertos y la conectividad necesaria para mantener la web operativa[cite: 6].
-  * **Seguridad informática:** para garantizar la protección del servidor, el cifrado del tráfico (HTTPS) y la privacidad de los datos de los usuarios[cite: 6].
-  * **Aplicaciones web:** para diseñar una interfaz intuitiva y gestionar correctamente la base de datos de productos y precios[cite: 6].
+
+  * **Servicios en red:** para administrar el alojamiento, la configuración de puertos y la conectividad necesaria para mantener la web operativa.
+  * **Seguridad informática:** para garantizar la protección del servidor, el cifrado del tráfico (HTTPS) y la privacidad de los datos de los usuarios.
+  * **Aplicaciones web:** para diseñar una interfaz intuitiva y gestionar correctamente la base de datos de productos y precios.
  
 </details>
 
