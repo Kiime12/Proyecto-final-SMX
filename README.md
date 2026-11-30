@@ -107,7 +107,22 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 
 <details>
   <summary><h2 styles="display: inline-block;">Mockup</h2></summary>
-  
+  El diseño de SparenSupers se estructura sobre una jerarquía visual que prioriza los
+contenedores principales en tono vino (#6B1E3A), una imagen que será de productos de 
+supermercado y una cabecera fija con accesos directos y buscador. La interfaz equilibrará
+su contenido gracias a las imágenes simétricas de supermercados escogidos, uniendo 
+fondos claros (#FFFAF0, #FFEFAD) con textos oscuros (#1F2937) para asegurar una 
+lectura limpia. 
+
+Mediante una rejilla flexible, se organizan zonas diferenciadas que incluyen botones 
+interactivos de acción rápida (+ y x). Gracias a la paleta de colores personalizada, una 
+tipografía legible, iconos universales y un adecuado espacio en blanco, la web ofrece una 
+respuesta fluida al usuario. 
+
+Todo el proyecto se intentará adaptar a dispositivos móviles y de escritorio bajo criterios 
+de accesibilidad, siguiendo un proceso de planificación, diseño con wireframes propios 
+y testeos.
+
 </details>
 
 
