@@ -49,8 +49,29 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 
 
 <details>
- <summary><h2 style="display: inline-block;">Arquitectura del software</h2></summary>
-  
+ <summary><h2 style="display: inline-block;">Arquitectura</h2></summary>
+
+  **SparenSupers** sigue una arquitectura **cliente-servidor**, separando la interfaz y las peticiones del usuario final del procesamiento lógico, el servidor web y el almacenamiento de datos. De este modo, cada componente cumple una función concreta y se integra con el resto para ofrecer la comparación de precios, la gestión de listas y las funciones adicionales del proyecto.
+
+  ### Identificación de componentes
+
+  | Componente de sistema | Tecnología o framework | Versión | Puerto | Descripción de uso o requisitos | Enlace a documentación o información adicional |
+  | :--- | :--- | :--- | :--- | :--- | :--- |
+  | **Hardware** | Servidor / VM (CPU multinúcleo, 4–8 GB RAM, 20–40 GB disco SSD, interfaz Ethernet) y estación cliente (PC/móvil con navegador y red) | N/A | no | Soporta el despliegue de la aplicación web, la base de datos y las pruebas de acceso desde clientes en la red. | [Guía de arquitectura y dimensionamiento](https://developer.mozilla.org/) |
+  | **Sistema operativo** | Linux (Debian / Ubuntu Server) — Software libre | Debian 12 / Ubuntu 24.04 LTS | no | Sistema operativo base del servidor por su estabilidad, seguridad y facilidad de administración en entornos web y de red. | [Documentación oficial de Debian](https://www.debian.org/doc/) |
+  | **Interfaz de usuario (Frontend)** | HTML5, CSS3 y JavaScript | HTML5 / CSS3 / ES2024 | 80 (HTTP) / 443 (HTTPS) | Presenta la interfaz de **SparenSupers** (identidad en tonos granate, crema y gris oscuro), permite comparar precios entre los 4 supermercados y 20 productos, gestionar listas y disparar la descarga en PDF o envío por correo. | [MDN Web Docs (HTML, CSS y JS)](https://developer.mozilla.org/) |
+  | **Lógica de negocio (Backend)** | PHP | PHP 8.3 | 80 / 443 (vía servidor web) | Procesa las peticiones del cliente, calcula comparativas de precios, gestiona usuarios y listas de compra, y coordina la generación de PDFs y correos. | [Documentación oficial de PHP](https://www.php.net/docs.php) |
+  | **Servidor web** | Apache HTTP Server | Apache 2.4 | 80 (HTTP) / 443 (HTTPS) | Recibe las solicitudes HTTP/HTTPS de los navegadores, sirve los recursos estáticos del frontend y ejecuta el código del backend. | [Documentación de Apache HTTP Server](https://httpd.apache.org/docs/) |
+  | **Base de datos** | MySQL | MySQL 8.0 | 3306 | Almacena de forma relacional y normalizada clientes, supermercados, categorías, productos, listas y tablas intermedias (`Cliente_Lista`, `Lista-Producto`, `Super-Productos`). | [Documentación oficial de MySQL](https://dev.mysql.com/doc/) |
+  | **Sistema gestor de base de datos** | MySQL Workbench / phpMyAdmin | MySQL Workbench 8.0 / phpMyAdmin 5.2 | 3306 / 80 (vía web) | Permite diseñar y revisar el modelo ER, ejecutar scripts SQL, administrar tablas, claves y realizar consultas o copias de seguridad. | [Documentación de MySQL Workbench](https://dev.mysql.com/doc/workbench/en/) |
+  | **Servicios de APIs** | API interna REST (JSON) + servicio de correo (SMTP) y librería PDF | REST / HTTP 1.1 / 2 | 80 / 443 (API) y 587 / 465 (SMTP) | Comunica el frontend con el backend para consultar productos y listas de forma asíncrona, además de apoyar la exportación de listas a PDF y su envío por email. | [Documentación sobre APIs REST](https://developer.mozilla.org/en-US/docs/Glossary/REST) |
+
+  ### Flujo general de comunicación
+
+  * El **cliente** (navegador web) envía peticiones HTTP/HTTPS hacia el **servidor web** (Apache)[cite: 2].
+  * El **backend** (PHP) atiende la lógica de la aplicación y consulta o actualiza los datos en **MySQL** a través del puerto `3306`[cite: 2].
+  * La respuesta vuelve al navegador para mostrar los precios ordenados, las listas de compra o las opciones de exportación/envío[cite: 7].
+
 </details>
 
 
