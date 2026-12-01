@@ -74,6 +74,12 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 
 </details>
 
+<details>
+  <summary><h2 style="display: inline-block;">Diagrama de red</h2></summary>
+
+  ![Diagrama de red](axoview.png)
+  
+</details>
 
 <details>
  <summary><h2 style="display: inline-block;">Tecnologías a utilizar</h2></summary>
@@ -83,24 +89,6 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 
 <details>
 <summary><h2 style="display: inline-block;">Red</h2></summary>
-  
-</details>
-
-
-<details>
-  <summary><h2 style="display: inline-block;">Diagrama de red</h2></summary>
-  
-</details>
-
-
-<details>
-  <summary><b>Mapa físico</b></summary>
-  
-</details>
-
-
-<details>
-  <summary><b>Mapa lógico</b></summary>
   
 </details>
 
