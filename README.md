@@ -51,7 +51,7 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 <details>
  <summary><h2 style="display: inline-block;">Arquitectura</h2></summary>
 
-  **SparenSupers** sigue una arquitectura **cliente-servidor**, separando la interfaz y las peticiones del usuario final del procesamiento lógico, el servidor web y el almacenamiento de datos. De este modo, cada componente cumple una función concreta y se integra con el resto para ofrecer la comparación de precios, la gestión de listas y las funciones adicionales del proyecto.
+  **SparenSupers** sigue una arquitectura cliente-servidor, separando la interfaz y las peticiones del usuario final del procesamiento lógico, el servidor web y el almacenamiento de datos. De este modo, cada componente cumple una función concreta y se integra con el resto para ofrecer la comparación de precios, la gestión de listas y las funciones adicionales del proyecto.
 
   ### Identificación de componentes
 
@@ -64,7 +64,7 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
   | **Servidor web** | Apache HTTP Server | Apache 2.4 | 80 (HTTP) / 443 (HTTPS) | Recibe las solicitudes HTTP/HTTPS de los navegadores, sirve los recursos estáticos del frontend y ejecuta el código del backend. | [Documentación de Apache HTTP Server](https://httpd.apache.org/docs/) |
   | **Base de datos** | MySQL | MySQL 8.0 | 3306 | Almacena de forma relacional y normalizada clientes, supermercados, categorías, productos, listas y tablas intermedias (`Cliente_Lista`, `Lista-Producto`, `Super-Productos`). | [Documentación oficial de MySQL](https://dev.mysql.com/doc/) |
   | **Sistema gestor de base de datos** | MySQL Workbench / phpMyAdmin | MySQL Workbench 8.0 / phpMyAdmin 5.2 | 3306 / 80 (vía web) | Permite diseñar y revisar el modelo ER, ejecutar scripts SQL, administrar tablas, claves y realizar consultas o copias de seguridad. | [Documentación de MySQL Workbench](https://dev.mysql.com/doc/workbench/en/) |
-  | **Servicios de APIs** | API interna REST (JSON) + servicio de correo (SMTP) y librería PDF | REST / HTTP 1.1 / 2 | 80 / 443 (API) y 587 / 465 (SMTP) | Comunica el frontend con el backend para consultar productos y listas de forma asíncrona, además de apoyar la exportación de listas a PDF y su envío por email. | [Documentación sobre APIs REST](https://developer.mozilla.org/en-US/docs/Glossary/REST) |
+  | **Servicios de APIs** |  |  |  |
 
   ### Flujo general de comunicación
 
