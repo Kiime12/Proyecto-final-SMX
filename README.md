@@ -98,22 +98,6 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
   
 </details>
 
-
-<details>
-  <summary><h2 styles="display: inline-block;">Diseño</h2></summary>
-
-  ![Diseño de la web](1.png)
-   ![Diseño de la web](2.png)
-    ![Diseño de la web](3.png)
-     ![Diseño de la web](4.png)
-      ![Diseño de la web](5.png)
-       ![Diseño de la web](6.png)
-        ![Diseño de la web](7.png)
-         ![Diseño de la web](8.png)
-  
-</details>
-
-
 <details>
   <summary><h2 styles="display: inline-block;">Mockup</h2></summary>
   El diseño de SparenSupers se estructura sobre una jerarquía visual que prioriza los
@@ -134,6 +118,21 @@ y testeos.
 
 ![Paleta de colores de SparenSupers](<AdobeColor-Mi tema de color.jpeg>)
 
+</details>
+
+
+<details>
+  <summary><h2 styles="display: inline-block;">Diseño</h2></summary>
+
+  ![Diseño de la web](1.png)
+   ![Diseño de la web](2.png)
+    ![Diseño de la web](3.png)
+     ![Diseño de la web](4.png)
+      ![Diseño de la web](5.png)
+       ![Diseño de la web](6.png)
+        ![Diseño de la web](7.png)
+         ![Diseño de la web](8.png)
+  
 </details>
 
 
