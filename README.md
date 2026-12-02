@@ -51,7 +51,7 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 <details>
  <summary><h2 style="display: inline-block;">Arquitectura</h2></summary>
 
-  **SparenSupers** sigue una arquitectura cliente-servidor, separando la interfaz y las peticiones del usuario final del procesamiento lógico, el servidor web y el almacenamiento de datos. De este modo, cada componente cumple una función concreta y se integra con el resto para ofrecer la comparación de precios, la gestión de listas y las funciones adicionales del proyecto.
+  SparenSupers sigue una arquitectura cliente-servidor, separando la interfaz y las peticiones del usuario final del procesamiento lógico, el servidor web y el almacenamiento de datos. De este modo, cada componente cumple una función concreta y se integra con el resto para ofrecer la comparación de precios, la gestión de listas y las funciones adicionales del proyecto.
 
   ### Identificación de componentes
 
@@ -146,7 +146,7 @@ y testeos.
 
 <details>
   <summary><h2 styles="display: inline-block;">Base de datos</h2></summary>
-La base de datos de **SparenSupers** está diseñada bajo un modelo relacional y normalizado para centralizar el catálogo, los precios por supermercado y las listas de compra de forma ordenada, evitando duplicidades y facilitando futuras ampliaciones.
+La base de datos de SparenSupers está diseñada bajo un modelo relacional y normalizado para centralizar el catálogo, los precios por supermercado y las listas de compra de forma ordenada, evitando duplicidades y facilitando futuras ampliaciones.
 
   ### Funciones que apoya la base de datos
 
