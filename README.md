@@ -68,7 +68,7 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 
   ### Flujo general de comunicación
 
-  * El **cliente** (navegador web) envía peticiones HTTP/HTTPS hacia el **servidor web** (Apache)[cite: 2].
+  * El **cliente** (navegador web) envía peticiones HTTP/HTTPS hacia el **servidor web** (Apache).
   * El **backend** (PHP) atiende la lógica de la aplicación y consulta o actualiza los datos en **MySQL** a través del puerto `3306`.
   * La respuesta vuelve al navegador para mostrar los precios ordenados, las listas de compra o las opciones de exportación/envío.
 
