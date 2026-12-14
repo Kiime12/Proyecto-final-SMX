@@ -72,9 +72,10 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 
   ### Flujo general de comunicación
 
-  * El **cliente** (navegador web) envía peticiones HTTP/HTTPS hacia el **servidor web** (Apache).
-  * El **backend** (PHP) atiende la lógica de la aplicación y consulta o actualiza los datos en **MySQL** a través del puerto `3306`.
-  * La respuesta vuelve al navegador para mostrar los precios ordenados, las listas de compra o las opciones de exportación/envío.
+  * El **cliente** (desde la red externa/casa) se conecta de forma cifrada a través de **Cloudflare** (túnel seguro y protección perimetral) hacia la infraestructura del centro.
+  * El tráfico atraviesa el firewall perimetral (**OPNsense**, con servicios de **DHCP y DNS**) e inspeccionado en modo activo por **Suricata (IPS)** para filtrar y bloquear paquetes maliciosos antes de enrutar las peticiones hacia la zona **DMZ**.
+  * En la **DMZ**, el **servidor web (Apache)** recibe la petición HTTP/HTTPS y el **backend (PHP)** procesa la lógica de **SparenSupers**, comunicándose de forma controlada con la zona de **Gestión**: consulta o actualiza los datos en **MySQL** (`3306`) y delega el envío de notificaciones o listas de compra al **servidor de correo (Postfix)** (`25` / `587`).
+  * La respuesta vuelve de forma segura al navegador del usuario, mientras que la zona de **Backup** resguarda periódicamente las copias de seguridad y el equipo **Admin PC** gestiona los servidores mediante **MySQL Workbench** y administración remota.
 
 </details>
 
