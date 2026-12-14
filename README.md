@@ -210,7 +210,7 @@ La base de datos de SparenSupers está diseñada bajo un modelo relacional y nor
 
 <details>
   <summary><h2 styles="display: inline-block;">Servicios</h2></summary>
-  - - - Explicado de un modo sencillo (vinculado al diagrama de red)
+  - - - vinculado al diagrama de red)
 </details>
 
 
