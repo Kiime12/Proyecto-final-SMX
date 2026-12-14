@@ -82,7 +82,7 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
 <details>
   <summary><h2 style="display: inline-block;">Diagrama de red</h2></summary>
 
-  ![Diagrama de red](AXOVIEW.png)
+  ![Diagrama de red](AXO.png)
   
 </details>
 
