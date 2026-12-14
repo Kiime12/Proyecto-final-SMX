@@ -63,7 +63,8 @@ La selección de mi idea nace de la necesidad de optimizar los recursos a la hor
   | **Lógica de negocio (Backend)** | PHP | PHP 8.3 | 80 / 443 (vía servidor web) | Procesa las peticiones del cliente, calcula comparativas de precios, gestiona usuarios y listas de compra, y coordina la generación de PDFs y correos. | [Documentación oficial de PHP](https://www.php.net/docs.php) |
   | **Servidor web** | Apache HTTP Server | Apache 2.4 | 80 (HTTP) / 443 (HTTPS) | Recibe las solicitudes HTTP/HTTPS de los navegadores, sirve los recursos estáticos del frontend y ejecuta el código del backend. | [Documentación de Apache HTTP Server](https://httpd.apache.org/docs/) |
   | **Base de datos** | MySQL | MySQL 8.0 | 3306 | Almacena de forma relacional y normalizada clientes, supermercados, categorías, productos, listas y tablas intermedias (`Cliente_Lista`, `Lista-Producto`, `Super-Productos`). | [Documentación oficial de MySQL](https://dev.mysql.com/doc/) |
-  | **Sistema gestor de base de datos** | MySQL Workbench / phpMyAdmin | MySQL Workbench 8.0 / phpMyAdmin 5.2 | 3306 / 80 (vía web) | Permite diseñar y revisar el modelo ER, ejecutar scripts SQL, administrar tablas, claves y realizar consultas o copias de seguridad. | [Documentación de MySQL Workbench](https://dev.mysql.com/doc/workbench/en/) |
+  | **Sistema gestor de base de datos** | MySQL Workbench | MySQL Workbench 8.0 | 3306 / 80 (vía web) | Permite diseñar y revisar el modelo ER, ejecutar scripts SQL, administrar tablas, claves y realizar consultas o copias de seguridad. | [Documentación de MySQL Workbench](https://dev.mysql.com/doc/workbench/en/) |
+  | **Sistema de detteción y prevención de intrusos (IPS)** | Suricata | Suricata 8.0.8 | 
   | **Servicios de APIs** |  |  |  |
 
   ### Flujo general de comunicación
